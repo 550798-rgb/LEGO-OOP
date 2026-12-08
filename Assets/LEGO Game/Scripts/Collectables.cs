@@ -8,11 +8,13 @@ public class Collectables : MonoBehaviour
    public TextMeshProUGUI CoinCount;
    public int CoinsCollected;
    public int TotalCoins;
+   public GameObject Goal;
 
     void Start()
     {
         TotalCoins = GameObject.FindGameObjectsWithTag("Coin").Length;
         CoinCount.text = CoinsCollected + "/" + TotalCoins;
+         Goal.SetActive(false);
 
     }
 
@@ -27,4 +29,6 @@ public class Collectables : MonoBehaviour
 
 
     }
+   
 }
+
