@@ -14,7 +14,7 @@ public class Collectables : MonoBehaviour
     {
         TotalCoins = GameObject.FindGameObjectsWithTag("Coin").Length;
         CoinCount.text = CoinsCollected + "/" + TotalCoins;
-         Goal.SetActive(false);
+//         Goal.SetActive(false);
 
     }
 
