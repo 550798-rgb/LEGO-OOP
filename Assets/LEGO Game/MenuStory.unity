@@ -2957,8 +2957,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: This is a small minigame based off a Greek legend. The game is simple and
-    all you have to do is collect coins.
+  m_text: "This is a small minigame based off a Greek legend. \nThe game is simple
+    and all you have to do is collect coins."
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: a14e522e426f5472a8c9710aa5b252b7, type: 2}
   m_sharedMaterial: {fileID: -6656905189396515994, guid: a14e522e426f5472a8c9710aa5b252b7,
